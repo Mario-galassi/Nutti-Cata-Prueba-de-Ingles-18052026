@@ -1,0 +1,1348 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" type="image/jpeg" href="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAgGBgcGBQgHBwcJCQgKDBQNDAsLDBkSEw8UHRofHh0aHBwgJC4nICIsIxwcKDcpLDAxNDQ0Hyc5PTgyPC4zNDL/2wBDAQkJCQwLDBgNDRgyIRwhMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjL/wAARCAAwADADASIAAhEBAxEB/8QAGQAAAwEBAQAAAAAAAAAAAAAABQYHBAMA/8QAMBAAAQMDAwIEBQMFAAAAAAAAAQIDBAAFEQYSITFBEyJRgQcUUmFxFUKxFiQyM6H/xAAYAQEBAQEBAAAAAAAAAAAAAAAEAwUAAf/EACERAAICAgEEAwAAAAAAAAAAAAECAAMEERITITGBI1Fh/9oADAMBAAIRAxEAPwC/Uram1FPs89lERlh1lDCn5AdJB27gBtI79aaaRfiHAKxFkodA8f8AtXGscrTyoY/B/mo5DMtZKxGKqtaFfxDR1ja/0lqchZWp0cMJIKwRwQfTnvQbUGs23WIcS2TBHcmHC3inKmQeMY+qgDtolQIiFSYqWUFWwJCwrafQ46H7VzctSZEePmbCaee3FiO6vDrhT3T260A5V7EpqPXGx005OxuUjTsx2dY47khYXIRlp1Q/cpJKSffGfeilANGLZXpWH4IUNoUlzccneFHcT70frSrO0BMzLQA5A+56lvUUJ653S3tIWlpEVXzJWoZ3HOAkD2/imSht9kR4VrdmPIKi0PJtOFbjwAD+a8tG0O51JIcakxj6Wu1skXu6zrlENvWwlthKElsOKSvclbvBwrnbv755rW3o12/OWe7m6u/LRSlbsFrlDjzZUAUrOOBuUknGDitEXXrMEuNak3+GoeRbLXl29MKGeT+K53XXNquMAQdNzJaJChhCm2DtQkdevSih1Pyg99RhrcHpa7b9QtKubenJbcK1f7HyXHIoSXiVnuORj784pjsl7Vci4xJjLjS2xuKFD/JP1Dr34NSeBPUyq8ytx+ZbbaZSsnJG7hR/Jpm+G1vvCrhIuMxlbEIoUhnf1dyRyB6YHXvU8e5y4A8SmRQgrLN5lKqfap1WJUSXbkQwGSst+MtWSdpPIT25HBqg0o6g0o/KVJctvgH5o5dbeJSEr+pJAPuKVkiwppITENQfdkT5bbdhiNtuLdExaUqVIkurbYdQQPKkpBTxz15BrHLmWp9C022VmfhK0oSpDgWs8L5SkeUADk457VRLRab7brY3EkSocsIGBkKTgdh3zj1oLO03e37y5IMGC4hbfhtlLmEtepUCMn2orVPxA16jK7l5d2/dycukw0XArd3KfQ22ARhRWFEnj7CrLojxf6Th+JnncUZH7dxxSvD+EzZugm3S6uSeQS023tB+2c9P+1RmWW47KGWUJQ22kJQlIwAB0AqmLjtW3JpLLyUsXik//9k=">
+<title>Nutti — Asistente de inglés de Cata 🦉</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+:root {
+  --purple: #8B5CF6;
+  --purple-dark: #6D28D9;
+  --purple-light: #EDE9FE;
+  --pink: #EC4899;
+  --pink-light: #FCE7F3;
+  --yellow: #FBBF24;
+  --yellow-light: #FEF3C7;
+  --green: #10B981;
+  --green-light: #D1FAE5;
+  --red: #EF4444;
+  --red-light: #FEE2E2;
+  --blue: #3B82F6;
+  --blue-light: #DBEAFE;
+  --bg: #FFF9F5;
+  --text: #1F2937;
+  --text-soft: #6B7280;
+  --card: #FFFFFF;
+  --border: #F3E8FF;
+  --shadow: 0 4px 14px rgba(139, 92, 246, 0.10);
+  --shadow-lg: 0 10px 30px rgba(139, 92, 246, 0.18);
+}
+body {
+  font-family: 'Quicksand', sans-serif;
+  background: var(--bg);
+  background-image:
+    radial-gradient(circle at 10% 10%, rgba(236, 72, 153, 0.05) 0%, transparent 40%),
+    radial-gradient(circle at 90% 80%, rgba(139, 92, 246, 0.06) 0%, transparent 40%);
+  color: var(--text);
+  min-height: 100vh;
+  padding: 16px;
+  font-size: 16px;
+}
+.container { max-width: 880px; margin: 0 auto; }
+
+/* HERO */
+.hero {
+  background: linear-gradient(135deg, #FFFFFF 0%, #FFF9F5 100%);
+  border-radius: 24px;
+  padding: 22px 24px;
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  margin-bottom: 18px;
+  box-shadow: var(--shadow);
+  border: 2px solid var(--purple-light);
+}
+.avatar {
+  width: 80px; height: 80px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #FFF5E6 0%, #FFE8D6 100%);
+  display: flex; align-items: center; justify-content: center;
+  flex-shrink: 0;
+  box-shadow: 0 6px 18px rgba(139, 92, 246, 0.25);
+  animation: bounce 2.5s ease-in-out infinite;
+  overflow: hidden;
+  border: 3px solid white;
+}
+.avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+@keyframes bounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-4px); }
+}
+.hero h1 { font-family: 'Fredoka', sans-serif; font-size: 22px; font-weight: 600; margin-bottom: 4px; }
+.hero p { font-size: 14px; color: var(--text-soft); line-height: 1.5; }
+
+/* TABS */
+.tabs {
+  display: flex; gap: 8px; flex-wrap: wrap;
+  margin-bottom: 18px;
+  padding: 12px; background: white;
+  border-radius: 18px; box-shadow: var(--shadow);
+}
+.tab {
+  background: transparent; border: 2px solid transparent;
+  border-radius: 12px;
+  padding: 8px 14px;
+  font-size: 13px; font-weight: 600;
+  cursor: pointer; color: var(--text-soft);
+  transition: all 0.2s;
+  font-family: 'Quicksand', sans-serif;
+}
+.tab:hover { background: var(--purple-light); color: var(--purple-dark); }
+.tab.active {
+  background: linear-gradient(135deg, var(--purple) 0%, var(--pink) 100%);
+  color: white;
+  box-shadow: 0 4px 12px rgba(139, 92, 246, 0.4);
+}
+
+/* PANELS */
+.panel { display: none; animation: fadeIn 0.3s ease; }
+.panel.active { display: block; }
+@keyframes fadeIn { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+
+.panel-card {
+  background: white;
+  border-radius: 20px;
+  padding: 20px;
+  box-shadow: var(--shadow);
+  border: 2px solid var(--purple-light);
+}
+.section-title { font-family: 'Fredoka', sans-serif; font-size: 19px; font-weight: 600; margin-bottom: 4px; }
+.section-sub { font-size: 14px; color: var(--text-soft); margin-bottom: 16px; line-height: 1.5; }
+
+/* BUTTONS */
+.btn {
+  background: white;
+  border: 2px solid var(--purple-light);
+  border-radius: 12px;
+  padding: 9px 18px;
+  font-size: 14px; font-weight: 600;
+  cursor: pointer;
+  font-family: 'Quicksand', sans-serif;
+  color: var(--text);
+  transition: all 0.15s;
+}
+.btn:hover { background: var(--purple-light); border-color: var(--purple); }
+.btn:active { transform: scale(0.96); }
+.btn-primary {
+  background: linear-gradient(135deg, var(--purple) 0%, var(--pink) 100%);
+  color: white;
+  border-color: transparent;
+  box-shadow: 0 4px 12px rgba(139, 92, 246, 0.3);
+}
+.btn-primary:hover { transform: translateY(-1px); box-shadow: 0 6px 16px rgba(139, 92, 246, 0.4); }
+
+/* FLASHCARDS */
+.flash-stage {
+  background: linear-gradient(135deg, #FFF9F5 0%, var(--purple-light) 100%);
+  border-radius: 20px;
+  padding: 28px 20px;
+  text-align: center;
+  min-height: 280px;
+  display: flex; flex-direction: column; justify-content: space-between;
+  border: 2px solid white;
+}
+.flash-icon { font-size: 70px; line-height: 1; margin: 10px 0 6px; }
+.flash-word {
+  font-family: 'Fredoka', sans-serif;
+  font-size: 36px; font-weight: 600;
+  margin: 6px 0 6px;
+  color: var(--purple-dark);
+}
+.flash-es { font-size: 16px; color: var(--text-soft); margin-bottom: 10px; font-style: italic; }
+.flash-analogy {
+  font-size: 13.5px; color: var(--purple-dark);
+  background: white;
+  padding: 12px 16px;
+  border-radius: 14px;
+  margin: 10px auto 0;
+  max-width: 420px;
+  line-height: 1.55;
+  border: 2px dashed var(--purple);
+  box-shadow: var(--shadow);
+}
+.flash-controls { display: flex; gap: 10px; justify-content: center; margin-top: 18px; flex-wrap: wrap; }
+.flash-counter { font-size: 13px; color: var(--text-soft); margin-top: 10px; font-weight: 600; }
+.progress-bar { height: 10px; background: white; border-radius: 5px; overflow: hidden; margin: 0 0 16px; box-shadow: inset 0 1px 3px rgba(0,0,0,0.06); }
+.progress-fill { height: 100%; background: linear-gradient(90deg, var(--purple) 0%, var(--pink) 100%); transition: width 0.4s; border-radius: 5px; }
+
+/* TIPS */
+.tip {
+  background: var(--yellow-light);
+  border-radius: 14px;
+  padding: 12px 16px;
+  margin-top: 14px;
+  font-size: 13.5px;
+  color: #92400E;
+  line-height: 1.6;
+  border-left: 4px solid var(--yellow);
+}
+.tip strong { color: #78350F; }
+
+/* MATCH */
+.match-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.match-card {
+  background: white;
+  border: 2px solid var(--purple-light);
+  border-radius: 14px;
+  padding: 14px 10px;
+  font-size: 15px; font-weight: 600;
+  cursor: pointer; text-align: center;
+  transition: all 0.18s; user-select: none;
+}
+.match-card:hover { transform: translateY(-2px); box-shadow: var(--shadow); }
+.match-card.selected { background: var(--blue-light); border-color: var(--blue); color: #1E40AF; }
+.match-card.matched { background: var(--green-light); border-color: var(--green); color: #065F46; cursor: default; opacity: 0.7; }
+.match-card.wrong { background: var(--red-light); border-color: var(--red); color: #991B1B; animation: shake 0.4s; }
+@keyframes shake { 0%, 100% { transform: translateX(0); } 25% { transform: translateX(-4px); } 75% { transform: translateX(4px); } }
+
+/* STORY */
+.story-card {
+  background: white;
+  border-radius: 16px;
+  padding: 16px;
+  margin-bottom: 12px;
+  border-left: 5px solid var(--purple);
+  box-shadow: var(--shadow);
+}
+.story-header { display: flex; align-items: center; gap: 10px; margin-bottom: 12px; }
+.story-flag { font-size: 32px; display: inline-block; }
+.story-name { font-family: 'Fredoka', sans-serif; font-size: 17px; font-weight: 600; }
+.story-en { font-size: 15px; color: var(--text); line-height: 1.75; }
+.story-es { font-size: 14px; color: var(--text-soft); line-height: 1.65; font-style: italic; margin-top: 10px; padding-top: 10px; border-top: 1px dashed var(--purple-light); display: none; }
+.story-es.show { display: block; }
+.story-key { background: var(--yellow); color: #78350F; padding: 1px 7px; border-radius: 6px; font-weight: 600; cursor: pointer; transition: all 0.15s; user-select: none; }
+.story-key.bold { background: var(--pink-light); color: #831843; }
+.story-key.hidden-word { background: var(--purple-dark); color: var(--purple-dark); border-radius: 6px; }
+.story-key.hidden-word:hover { background: var(--purple); }
+.story-key.revealed { background: var(--green-light); color: #065F46; animation: pop 0.3s; }
+@keyframes pop { 0% { transform: scale(1); } 50% { transform: scale(1.15); } 100% { transform: scale(1); } }
+.story-listen-btn { background: white; border: 2px solid var(--purple-light); border-radius: 50%; width: 32px; height: 32px; cursor: pointer; display: inline-flex; align-items: center; justify-content: center; margin-left: auto; transition: all 0.15s; }
+.story-listen-btn:hover { background: var(--purple-light); border-color: var(--purple); }
+.story-modes { display: flex; gap: 8px; margin-bottom: 16px; flex-wrap: wrap; padding: 6px; background: var(--purple-light); border-radius: 14px; }
+.story-mode-btn { flex: 1; min-width: 100px; background: transparent; border: none; border-radius: 10px; padding: 8px 12px; font-size: 13px; font-weight: 600; cursor: pointer; color: var(--purple-dark); font-family: 'Quicksand', sans-serif; transition: all 0.15s; }
+.story-mode-btn:hover { background: rgba(255,255,255,0.6); }
+.story-mode-btn.active { background: white; box-shadow: var(--shadow); color: var(--purple-dark); }
+.story-controls { display: flex; gap: 10px; margin-bottom: 14px; flex-wrap: wrap; }
+.hide-instructions { background: var(--yellow-light); padding: 12px 14px; border-radius: 12px; margin-bottom: 14px; font-size: 13.5px; color: #92400E; line-height: 1.55; border-left: 4px solid var(--yellow); }
+
+/* FILL IN */
+.fill-sentence { font-size: 17px; line-height: 1.9; margin-bottom: 14px; padding: 10px 14px; background: var(--purple-light); border-radius: 12px; }
+.fill-blank {
+  display: inline-block; min-width: 100px;
+  border-bottom: 3px dashed var(--purple);
+  padding: 2px 8px; margin: 0 3px;
+  color: var(--purple-dark); font-weight: 700;
+  cursor: pointer; transition: all 0.18s;
+  background: white; border-radius: 6px 6px 0 0;
+}
+.fill-blank.filled { border-bottom-color: var(--green); color: #065F46; border-bottom-style: solid; background: var(--green-light); }
+.fill-options { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; padding: 12px; background: #FFF9F5; border-radius: 12px; }
+.fill-opt { background: white; border: 2px solid var(--purple-light); border-radius: 10px; padding: 8px 14px; font-size: 14px; font-weight: 600; cursor: pointer; transition: all 0.15s; font-family: 'Quicksand', sans-serif; }
+.fill-opt:hover { background: var(--yellow-light); border-color: var(--yellow); transform: translateY(-1px); }
+.fill-opt.used { opacity: 0.25; pointer-events: none; }
+.fill-opt.selected { background: var(--purple); color: white; border-color: var(--purple-dark); }
+
+/* MEMORY */
+.mem-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; }
+.mem-card {
+  aspect-ratio: 1;
+  background: linear-gradient(135deg, var(--purple) 0%, var(--pink) 100%);
+  border-radius: 14px;
+  cursor: pointer;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 22px; font-weight: 600; color: white;
+  transition: transform 0.3s, background 0.2s;
+  user-select: none;
+  box-shadow: var(--shadow);
+  font-family: 'Fredoka', sans-serif;
+  text-align: center;
+  padding: 4px;
+}
+.mem-card:hover { transform: scale(1.04); }
+.mem-card.flipped { background: white; color: var(--purple-dark); border: 2px solid var(--purple); }
+.mem-card.matched { background: var(--green-light); color: #065F46; border: 2px solid var(--green); cursor: default; transform: scale(0.95); }
+.mem-card.hidden-back::before { content: '?'; font-size: 28px; font-weight: 700; }
+.mem-card.flipped::before, .mem-card.matched::before { content: none; }
+
+/* DETECTIVE */
+.detective-card { background: white; border-radius: 16px; padding: 16px; margin-bottom: 14px; box-shadow: var(--shadow); border: 2px solid var(--blue-light); }
+.detective-title { font-family: 'Fredoka', sans-serif; font-size: 16px; font-weight: 600; margin-bottom: 10px; color: var(--blue); }
+.detective-clue { background: var(--yellow-light); border-radius: 10px; padding: 10px 14px; font-size: 14px; font-style: italic; line-height: 1.6; margin: 6px 0; color: #92400E; border-left: 4px solid var(--yellow); }
+
+/* VENN */
+.venn-box { background: white; border-radius: 16px; padding: 16px; box-shadow: var(--shadow); }
+.venn-cols { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 10px; margin-top: 12px; }
+.venn-col { background: #FFF9F5; border-radius: 14px; padding: 12px 10px; min-height: 160px; border: 2px dashed var(--purple-light); }
+.venn-col-title { font-family: 'Fredoka', sans-serif; font-size: 14px; font-weight: 600; text-align: center; margin-bottom: 10px; padding-bottom: 8px; border-bottom: 2px solid var(--purple-light); }
+.venn-slot { background: white; border: 2px solid var(--purple-light); border-radius: 10px; padding: 7px 10px; font-size: 12.5px; margin-bottom: 6px; font-weight: 600; }
+.venn-slot.ok { background: var(--green-light); border-color: var(--green); color: #065F46; }
+.venn-slot.no { background: var(--red-light); border-color: var(--red); color: #991B1B; }
+.venn-bank { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; padding: 14px; background: var(--purple-light); border-radius: 14px; }
+.venn-item { background: white; border: 2px solid var(--purple); border-radius: 10px; padding: 8px 14px; font-size: 13.5px; font-weight: 600; cursor: pointer; transition: all 0.15s; user-select: none; }
+.venn-item:hover { background: var(--yellow-light); transform: translateY(-1px); }
+.venn-item.selected { background: var(--purple); color: white; transform: scale(1.05); }
+.venn-item.used { opacity: 0.25; pointer-events: none; }
+
+/* DICTATION */
+.dict-stage { background: white; border-radius: 16px; padding: 18px; box-shadow: var(--shadow); }
+.dict-listen { display: flex; align-items: center; gap: 14px; margin-bottom: 16px; padding: 14px; background: linear-gradient(135deg, var(--purple-light) 0%, var(--pink-light) 100%); border-radius: 14px; }
+.dict-listen-btn {
+  background: linear-gradient(135deg, var(--purple) 0%, var(--pink) 100%);
+  color: white; border: none; border-radius: 50%;
+  width: 48px; height: 48px;
+  cursor: pointer; display: flex; align-items: center; justify-content: center;
+  flex-shrink: 0;
+  box-shadow: 0 4px 12px rgba(139, 92, 246, 0.4);
+  transition: transform 0.15s;
+}
+.dict-listen-btn:hover { transform: scale(1.08); }
+.dict-listen-btn:active { transform: scale(0.95); }
+.dict-input {
+  width: 100%;
+  padding: 12px 16px;
+  border: 2px solid var(--purple-light);
+  border-radius: 12px;
+  font-size: 16px;
+  font-family: 'Quicksand', sans-serif;
+  font-weight: 600;
+  outline: none;
+  transition: border-color 0.15s;
+}
+.dict-input:focus { border-color: var(--purple); }
+.dict-counter { font-size: 13px; color: var(--text-soft); margin: 10px 0; font-weight: 600; }
+
+/* QUIZ */
+.quiz-q { background: white; border-radius: 16px; padding: 18px; margin-bottom: 14px; box-shadow: var(--shadow); border: 2px solid var(--purple-light); }
+.quiz-q-num { font-size: 12px; color: var(--purple); text-transform: uppercase; letter-spacing: 1px; margin-bottom: 6px; font-weight: 700; }
+.quiz-q-text { font-size: 16px; font-weight: 600; margin-bottom: 14px; line-height: 1.5; }
+.quiz-options { display: flex; flex-direction: column; gap: 8px; }
+.quiz-opt { background: white; border: 2px solid var(--purple-light); border-radius: 12px; padding: 11px 14px; font-size: 14.5px; font-weight: 600; cursor: pointer; text-align: left; transition: all 0.15s; font-family: 'Quicksand', sans-serif; color: var(--text); }
+.quiz-opt:hover { background: var(--purple-light); border-color: var(--purple); }
+.quiz-opt.correct { background: var(--green-light); border-color: var(--green); color: #065F46; }
+.quiz-opt.wrong { background: var(--red-light); border-color: var(--red); color: #991B1B; }
+.quiz-opt:disabled { cursor: default; }
+.feedback { font-size: 13.5px; margin-top: 10px; padding: 10px 14px; border-radius: 12px; line-height: 1.55; font-weight: 500; }
+.feedback.ok { background: var(--green-light); color: #065F46; }
+.feedback.no { background: var(--red-light); color: #991B1B; }
+.score-banner {
+  background: linear-gradient(135deg, var(--green-light) 0%, var(--yellow-light) 100%);
+  border-radius: 20px;
+  padding: 24px;
+  text-align: center;
+  margin-top: 18px;
+  box-shadow: var(--shadow-lg);
+  border: 3px solid var(--green);
+}
+.score-num { font-family: 'Fredoka', sans-serif; font-size: 48px; font-weight: 700; color: #065F46; margin: 8px 0; }
+.score-label { font-size: 14.5px; color: #047857; font-weight: 600; }
+
+/* LINKS */
+.links-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.link-btn {
+  background: white;
+  border: 2px solid var(--purple-light);
+  border-radius: 16px;
+  padding: 16px;
+  display: flex; flex-direction: column; gap: 6px;
+  text-decoration: none; color: var(--text);
+  transition: all 0.2s;
+  box-shadow: var(--shadow);
+}
+.link-btn:hover { transform: translateY(-3px); border-color: var(--purple); box-shadow: var(--shadow-lg); }
+.link-icon { font-size: 28px; }
+.link-title { font-family: 'Fredoka', sans-serif; font-size: 15px; font-weight: 600; }
+.link-sub { font-size: 12.5px; color: var(--text-soft); }
+
+/* STATUS */
+.status { font-size: 13.5px; color: var(--text-soft); margin-top: 14px; font-weight: 600; }
+.status strong { color: var(--green); font-size: 15px; }
+
+/* RESPONSIVE */
+@media (max-width: 600px) {
+  .hero { padding: 18px; }
+  .avatar { width: 64px; height: 64px; }
+  .hero h1 { font-size: 18px; }
+  .links-grid { grid-template-columns: 1fr; }
+  .venn-cols { grid-template-columns: 1fr; }
+  .venn-col { min-height: auto; }
+  .mem-grid { grid-template-columns: repeat(4, 1fr); gap: 6px; }
+  .mem-card { font-size: 13px; }
+  .mem-card.hidden-back::before { font-size: 20px; }
+  .flash-word { font-size: 28px; }
+  .flash-icon { font-size: 56px; }
+  .tab { padding: 7px 11px; font-size: 12px; }
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+
+  <!-- HERO -->
+  <div class="hero">
+    <div class="avatar"><img src="data:image/jpeg;base64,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" alt="Nutti" /></div>
+    <div>
+      <h1>¡Hola Cata! Soy Nutti 🎀</h1>
+      <p>Tu asistente personal para la prueba del lunes. Tenés 9 actividades para practicar a tu ritmo. ¡Vos podés, Cata!</p>
+    </div>
+  </div>
+
+  <!-- TABS -->
+  <div class="tabs" id="tabs">
+    <button class="tab active" data-tab="flash">🃏 Tarjetitas</button>
+    <button class="tab" data-tab="match">🔗 Unir</button>
+    <button class="tab" data-tab="story">📖 Cuento</button>
+    <button class="tab" data-tab="fill">✍️ Completar</button>
+    <button class="tab" data-tab="mem">🧠 Memoria</button>
+    <button class="tab" data-tab="detective">🔍 Detective</button>
+    <button class="tab" data-tab="venn">🔵 Comparar</button>
+    <button class="tab" data-tab="dict">🎧 Dictado</button>
+    <button class="tab" data-tab="quiz">⭐ Test final</button>
+    <button class="tab" data-tab="links">🌐 Links extra</button>
+  </div>
+
+  <!-- PANEL: FLASHCARDS -->
+  <div class="panel active" id="panel-flash">
+    <div class="panel-card">
+      <h2 class="section-title">🃏 Tarjetitas mágicas</h2>
+      <p class="section-sub">Mirá la palabra, decila en voz alta y tocá "Siguiente". La analogía te ayuda a recordar.</p>
+      <div class="progress-bar"><div class="progress-fill" id="flash-progress"></div></div>
+      <div class="flash-stage">
+        <div>
+          <div class="flash-icon" id="flash-icon">🎂</div>
+          <div class="flash-word" id="flash-word">cake</div>
+          <div class="flash-es" id="flash-es">torta</div>
+          <div class="flash-analogy" id="flash-analogy">💡 Pensá en "cake" como "kekita" — suena parecido.</div>
+        </div>
+        <div>
+          <div class="flash-counter" id="flash-counter">Palabra 1 de 13</div>
+          <div class="flash-controls">
+            <button class="btn" id="flash-prev">← Anterior</button>
+            <button class="btn" id="flash-speak">🔊 Escuchar</button>
+            <button class="btn btn-primary" id="flash-next">Siguiente →</button>
+          </div>
+        </div>
+      </div>
+      <div class="tip">💡 <strong>Truco de Nutti:</strong> repetí cada palabra 3 veces en voz alta mientras mirás el dibujito. Tu cerebro la guarda mejor cuando escucha + ve + dice.</div>
+    </div>
+  </div>
+
+  <!-- PANEL: MATCH -->
+  <div class="panel" id="panel-match">
+    <div class="panel-card">
+      <h2 class="section-title">🔗 Unir palabras con su significado</h2>
+      <p class="section-sub">Tocá una palabra en inglés y después su significado en español. ¡Como buscar pares!</p>
+      <div id="match-grid" class="match-grid"></div>
+      <p class="status" id="match-status">Pares: 0 / 7</p>
+      <button class="btn" id="match-reset" style="margin-top: 10px;">🔄 Reiniciar</button>
+      <div class="tip">🧠 <strong>Pensamiento analítico:</strong> antes de tocar, pensá: "¿Esta palabra qué cosa describe? ¿Algo que se come, algo que se hace?"</div>
+    </div>
+  </div>
+
+  <!-- PANEL: STORY -->
+  <div class="panel" id="panel-story">
+    <div class="panel-card">
+      <h2 class="section-title">📖 Birthdays Around the World</h2>
+      <p class="section-sub">Leé el texto del manual, ocultá palabras para repasar, y respondé las preguntas.</p>
+
+      <div class="story-modes">
+        <button class="story-mode-btn active" data-mode="read">📖 Leer</button>
+        <button class="story-mode-btn" data-mode="hide">🙈 Ocultar palabras</button>
+        <button class="story-mode-btn" data-mode="questions">❓ Preguntas</button>
+      </div>
+
+      <!-- MODO LEER -->
+      <div class="story-section" id="story-read">
+        <div class="story-controls">
+          <button class="btn" id="story-translate-toggle">🌐 Mostrar traducción</button>
+          <button class="btn" id="story-listen-all">🔊 Escuchar todo</button>
+        </div>
+        <div id="story-cards-read"></div>
+      </div>
+
+      <!-- MODO OCULTAR -->
+      <div class="story-section" id="story-hide" style="display:none;">
+        <div class="hide-instructions">
+          🙈 <strong>Tocá una palabra amarilla para taparla.</strong> Tratá de recordarla y tocala otra vez para revelar. ¡Es como jugar a "¿cómo era esa palabra?"!
+        </div>
+        <div id="story-cards-hide"></div>
+      </div>
+
+      <!-- MODO PREGUNTAS -->
+      <div class="story-section" id="story-questions" style="display:none;">
+        <div id="story-questions-container"></div>
+      </div>
+
+      <div class="tip">🌍 <strong>Truco para recordar países:</strong><br>• 🇨🇳 China → <em>long noodles = long life</em><br>• 🇨🇦 Canadá → <em>coin in cake + butter on nose</em><br>• 🇩🇪 Alemania → <em>NO chores or homework</em><br>• 🇲🇽 México → <em>piñata with a stick</em></div>
+    </div>
+  </div>
+
+  <!-- PANEL: FILL -->
+  <div class="panel" id="panel-fill">
+    <div class="panel-card">
+      <h2 class="section-title">✍️ Completar las oraciones</h2>
+      <p class="section-sub">Tocá una palabra de abajo y después el espacio donde va. ¡Como un rompecabezas!</p>
+      <div id="fill-stage"></div>
+      <p class="status" id="fill-status">0 / 6 completas</p>
+      <button class="btn" id="fill-reset" style="margin-top: 10px;">🔄 Reiniciar</button>
+      <div class="tip">🧠 <strong>Tip:</strong> leé toda la oración primero. ¿Qué falta — una acción o una cosa? Eso te da la pista.</div>
+    </div>
+  </div>
+
+  <!-- PANEL: MEMORY -->
+  <div class="panel" id="panel-mem">
+    <div class="panel-card">
+      <h2 class="section-title">🧠 Juego de memoria</h2>
+      <p class="section-sub">Encontrá los pares: palabra en inglés con su dibujito. ¡Acordate dónde estaba cada uno!</p>
+      <div id="mem-grid" class="mem-grid"></div>
+      <p class="status"><span id="mem-status">Pares: 0 / 8</span> · <span id="mem-moves">Intentos: 0</span></p>
+      <button class="btn" id="mem-reset" style="margin-top: 10px;">🔄 Mezclar otra vez</button>
+      <div class="tip">🎯 <strong>Truco:</strong> cuando das vuelta una carta, decí en voz alta qué hay. Tu cerebro la recuerda mejor.</div>
+    </div>
+  </div>
+
+  <!-- PANEL: DETECTIVE -->
+  <div class="panel" id="panel-detective">
+    <div class="panel-card">
+      <h2 class="section-title">🔍 Detective de lectura</h2>
+      <p class="section-sub">Leé las pistas y descubrí de qué país habla. ¡Entrena la comprensión lectora!</p>
+      <div id="detective-container"></div>
+      <p class="status" id="detective-status">0 / 4 resueltos</p>
+      <button class="btn" id="detective-reset" style="margin-top: 10px;">🔄 Empezar de nuevo</button>
+      <div class="tip">🕵️‍♀️ <strong>Cómo piensa un detective:</strong> buscá las palabras clave. ¿Dice "piñata"? ¡México! ¿"Long noodles"? ¡China!</div>
+    </div>
+  </div>
+
+  <!-- PANEL: VENN -->
+  <div class="panel" id="panel-venn">
+    <div class="panel-card">
+      <h2 class="section-title">🔵 Comparar — Canadá vs México</h2>
+      <p class="section-sub">Tocá una palabra y después la columna correcta: solo Canadá, los dos, o solo México.</p>
+      <div class="venn-box">
+        <div class="venn-cols">
+          <div class="venn-col"><div class="venn-col-title">🇨🇦 Canadá</div><div id="col-canada"></div></div>
+          <div class="venn-col"><div class="venn-col-title">Both / Los dos</div><div id="col-both"></div></div>
+          <div class="venn-col"><div class="venn-col-title">🇲🇽 México</div><div id="col-mexico"></div></div>
+        </div>
+        <p style="font-size: 13px; color: var(--text-soft); margin: 14px 0 4px; font-weight: 600;">Tocá una palabra y después una columna:</p>
+        <div class="venn-bank" id="venn-bank"></div>
+        <p class="status" id="venn-status">0 / 6 colocadas</p>
+        <button class="btn" id="venn-reset" style="margin-top: 10px;">🔄 Reiniciar</button>
+      </div>
+      <div class="tip">🔍 <strong>Pensá así:</strong> "¿Esto pasa solo en Canadá? ¿Solo en México? ¿O en los dos?"</div>
+    </div>
+  </div>
+
+  <!-- PANEL: DICTATION -->
+  <div class="panel" id="panel-dict">
+    <div class="panel-card">
+      <h2 class="section-title">🎧 Práctica de dictado</h2>
+      <p class="section-sub">Escuchá la palabra y escribila. ¡Igual que el lunes!</p>
+      <div class="dict-stage">
+        <div class="dict-listen">
+          <button class="dict-listen-btn" id="dict-play" aria-label="Escuchar palabra">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="white"><path d="M8 5v14l11-7z"/></svg>
+          </button>
+          <div>
+            <div style="font-size: 14px; font-weight: 600; color: var(--purple-dark);">Tocá el botón y escuchá</div>
+            <div style="font-size: 12.5px; color: var(--purple); margin-top: 2px;">Podés escucharla varias veces 🎧</div>
+          </div>
+        </div>
+        <input type="text" class="dict-input" id="dict-input" placeholder="Escribí lo que escuchaste..." autocomplete="off">
+        <div class="dict-counter" id="dict-counter">Palabra 1 de 13</div>
+        <div class="flash-controls">
+          <button class="btn" id="dict-check">✓ Comprobar</button>
+          <button class="btn btn-primary" id="dict-skip">Siguiente →</button>
+        </div>
+        <div class="feedback" id="dict-feedback" style="display:none;"></div>
+      </div>
+      <div class="tip">👂 <strong>Truco:</strong> antes de escribir, decí la palabra en voz alta. ¿Qué letras tiene cada sonido?</div>
+    </div>
+  </div>
+
+  <!-- PANEL: QUIZ -->
+  <div class="panel" id="panel-quiz">
+    <div class="panel-card">
+      <h2 class="section-title">⭐ Test final — ¡a darlo todo!</h2>
+      <p class="section-sub">10 preguntas mezcladas. ¡Suerte, Cata!</p>
+      <div id="quiz-container"></div>
+      <div id="quiz-result"></div>
+    </div>
+  </div>
+
+  <!-- PANEL: LINKS -->
+  <div class="panel" id="panel-links">
+    <div class="panel-card">
+      <h2 class="section-title">🌐 Actividades extra de la seño Grace</h2>
+      <p class="section-sub">Estos son los links que mandó la maestra. Se abren en otra pestaña.</p>
+      <div class="links-grid">
+        <a class="link-btn" href="https://www.liveworksheets.com/worksheet/en/english-second-language-esl/73639" target="_blank" rel="noopener">
+          <div class="link-icon">📝</div>
+          <div class="link-title">Liveworksheet 1</div>
+          <div class="link-sub">Actividad de la maestra</div>
+        </a>
+        <a class="link-btn" href="https://www.liveworksheets.com/worksheet/en/english-second-language-esl/1068417" target="_blank" rel="noopener">
+          <div class="link-icon">📝</div>
+          <div class="link-title">Liveworksheet 2</div>
+          <div class="link-sub">Actividad de la maestra</div>
+        </a>
+        <a class="link-btn" href="https://www.liveworksheets.com/worksheet/en/english-second-language-esl/612288" target="_blank" rel="noopener">
+          <div class="link-icon">📝</div>
+          <div class="link-title">Liveworksheet 3</div>
+          <div class="link-sub">Actividad de la maestra</div>
+        </a>
+        <a class="link-btn" href="https://www.liveworksheets.com/worksheet/en/english-second-language-esl/1215869" target="_blank" rel="noopener">
+          <div class="link-icon">📝</div>
+          <div class="link-title">Liveworksheet 4</div>
+          <div class="link-sub">Actividad de la maestra</div>
+        </a>
+        <a class="link-btn" href="https://www.liveworksheets.com/worksheet/en/english-second-language-esl/44911" target="_blank" rel="noopener">
+          <div class="link-icon">📝</div>
+          <div class="link-title">Liveworksheet 5</div>
+          <div class="link-sub">Actividad de la maestra</div>
+        </a>
+        <a class="link-btn" href="https://www.youtube.com/watch?v=vFWTL25SeKw" target="_blank" rel="noopener">
+          <div class="link-icon">🎬</div>
+          <div class="link-title">Video YouTube</div>
+          <div class="link-sub">Para mirar y escuchar</div>
+        </a>
+      </div>
+      <div class="tip">📌 Estos links se abren en otra pestaña. Cubren el mismo tema que practicamos en Nutti.</div>
+    </div>
+  </div>
+
+</div>
+
+<script>
+// ============ DATA ============
+const flashcards = [
+  {w:'cake', es:'torta', icon:'🎂', a:'Suena como "kek". La torta con velas del cumple.'},
+  {w:'candle', es:'vela', icon:'🕯️', a:'"Candle" — una luz chiquita que sopla el viento.'},
+  {w:'candy', es:'caramelo / golosina', icon:'🍬', a:'"Candy" — lo que cae de la piñata.'},
+  {w:'present', es:'regalo', icon:'🎁', a:'"Present" es como "presente" — algo que te dan envuelto.'},
+  {w:'balloon', es:'globo', icon:'🎈', a:'"Balloon" — un balón pero lleno de aire.'},
+  {w:'celebrate', es:'celebrar / festejar', icon:'🎉', a:'"Celebrate" se parece a "celebrar" — casi igual.'},
+  {w:'birthday', es:'cumpleaños', icon:'🎂', a:'"Birth" (nacimiento) + "day" (día) = el día que naciste.'},
+  {w:'give', es:'dar', icon:'🤲', a:'"Give me five!" = dame cinco. Give = dar.'},
+  {w:'party', es:'fiesta', icon:'🥳', a:'"Party" — ¡igual que "party" en español!'},
+  {w:'invite', es:'invitar', icon:'💌', a:'"Invite" suena a "invitar" — casi igual.'},
+  {w:'light', es:'encender / luz', icon:'🔥', a:'"Light the candles" = encender las velas.'},
+  {w:'wish', es:'deseo / pedir un deseo', icon:'⭐', a:'"Make a wish" = pedí un deseo antes de soplar.'},
+  {w:'open', es:'abrir', icon:'📦', a:'"Open the present" = abrir el regalo.'}
+];
+
+const matchPairs = [
+  {en:'cake', es:'torta'}, {en:'present', es:'regalo'}, {en:'wish', es:'deseo'},
+  {en:'invite', es:'invitar'}, {en:'candle', es:'vela'}, {en:'open', es:'abrir'},
+  {en:'balloon', es:'globo'}
+];
+
+const fillSentences = [
+  {pre:'My dad ', post:' the candles on the cake.', answer:'lights', hint:'enciende'},
+  {pre:'I make a ', post:' and blow out the candles.', answer:'wish', hint:'deseo'},
+  {pre:'I ', post:' my friends to my birthday party.', answer:'invite', hint:'invito'},
+  {pre:'My grandparents ', post:' me money for my birthday.', answer:'give', hint:'dan'},
+  {pre:'There is a ', post:' in the birthday cake (in Canada).', answer:'coin', hint:'moneda'},
+  {pre:'Then, I ', post:' my presents!', answer:'open', hint:'abro'}
+];
+
+const memoryPairs = [
+  {word:'cake', icon:'🎂'}, {word:'candle', icon:'🕯️'},
+  {word:'balloon', icon:'🎈'}, {word:'present', icon:'🎁'},
+  {word:'party', icon:'🥳'}, {word:'wish', icon:'⭐'},
+  {word:'piñata', icon:'🪅'}, {word:'candy', icon:'🍬'}
+];
+
+const detectiveCases = [
+  {clues:['I eat long noodles on my birthday.','My grandparents give me money.','Long noodles mean a long life.'], options:['China','Canada','Germany','Mexico'], correct:0, fb:'¡Detective genial! "Long noodles" = 🇨🇳 China.'},
+  {clues:['I hit a piñata with a stick.','My piñata is full of candy.','We sing a Mexican birthday song.'], options:['China','Canada','Germany','Mexico'], correct:3, fb:'¡Eso es! Piñata + canción mexicana = 🇲🇽 México.'},
+  {clues:['There is a coin in my birthday cake.','My friends put butter on my nose for good luck.','I invite my friends.'], options:['China','Canada','Germany','Mexico'], correct:1, fb:'¡Bien! Moneda en la torta + manteca en la nariz = 🇨🇦 Canadá.'},
+  {clues:["I don't do chores or homework on my birthday.",'My family decorates the house.','My dad lights the candles.'], options:['China','Canada','Germany','Mexico'], correct:2, fb:'¡Sí! NO tareas = Uma de 🇩🇪 Alemania.'}
+];
+
+const vennItems = [
+  {label:'piñata', col:'mexico'},
+  {label:'coin in cake', col:'canada'},
+  {label:'butter on nose', col:'canada'},
+  {label:'have a party', col:'both'},
+  {label:'birthday song', col:'both'},
+  {label:'Mexican song', col:'mexico'}
+];
+
+const dictWords = ['cake','candle','candy','present','balloon','birthday','party','invite','wish','open','give','light','celebrate'];
+
+const quizQuestions = [
+  {q:'¿Cómo se dice "torta" en inglés?', opts:['candy','cake','candle','party'], correct:1, fb:'Cake = torta. Candle es vela 🕯️'},
+  {q:'What does Hong eat for his birthday in China?', opts:['piñata','cake only','long noodles','pizza'], correct:2, fb:'Long noodles = vida larga 🍜'},
+  {q:"In Canada, what do friends put on Michelle's nose?", opts:['cake','butter','candy','water'], correct:1, fb:'Butter en la nariz para la suerte 🇨🇦'},
+  {q:'¿Qué significa "give"?', opts:['recibir','dar','tener','querer'], correct:1, fb:'Give = dar 🤲'},
+  {q:'Uma is from...', opts:['Mexico','China','Germany','Canada'], correct:2, fb:'Uma es de Germany 🇩🇪'},
+  {q:'¿Qué hace Raul con la piñata?', opts:['la come','la abre con manos','le pega con un palo','la regala'], correct:2, fb:'Cubre los ojos y le pega con un stick 🪅'},
+  {q:'"I make a ___ and blow out the candles."', opts:['party','wish','cake','gift'], correct:1, fb:'Make a WISH = pedir un deseo ⭐'},
+  {q:'¿Qué se compara en el texto? (Reading Strategy)', opts:['comidas','cumpleaños en países','animales','colegios'], correct:1, fb:'Compara cumpleaños around the world 🌍'},
+  {q:'In China, what represents a long life?', opts:['cake','candles','long noodles','presents'], correct:2, fb:'Long noodles = long life 🍜'},
+  {q:'¿Qué significa "open the presents"?', opts:['cerrar','comprar','abrir los regalos','dar'], correct:2, fb:'Open = abrir 🎁'}
+];
+
+// ============ UTILS ============
+function shuffle(arr){const a=arr.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;}
+
+let voicesReady = false;
+function loadVoices(){ voicesReady = true; }
+if ('speechSynthesis' in window) {
+  speechSynthesis.onvoiceschanged = loadVoices;
+  loadVoices();
+}
+function speak(text){
+  if (!('speechSynthesis' in window)) return;
+  try {
+    speechSynthesis.cancel();
+    const u = new SpeechSynthesisUtterance(text);
+    u.lang = 'en-US';
+    u.rate = 0.8;
+    u.pitch = 1.1;
+    const voices = speechSynthesis.getVoices();
+    const enVoice = voices.find(v => v.lang.startsWith('en'));
+    if (enVoice) u.voice = enVoice;
+    speechSynthesis.speak(u);
+  } catch(e){ console.log('speech error', e); }
+}
+
+// ============ TABS ============
+document.querySelectorAll('.tab').forEach(t => {
+  t.addEventListener('click', () => {
+    document.querySelectorAll('.tab').forEach(x => x.classList.remove('active'));
+    document.querySelectorAll('.panel').forEach(x => x.classList.remove('active'));
+    t.classList.add('active');
+    document.getElementById('panel-' + t.dataset.tab).classList.add('active');
+    window.scrollTo({top: 0, behavior: 'smooth'});
+  });
+});
+
+// ============ FLASHCARDS ============
+let fIdx = 0;
+function renderFlash(){
+  const c = flashcards[fIdx];
+  document.getElementById('flash-icon').textContent = c.icon;
+  document.getElementById('flash-word').textContent = c.w;
+  document.getElementById('flash-es').textContent = c.es;
+  document.getElementById('flash-analogy').innerHTML = '💡 ' + c.a;
+  document.getElementById('flash-counter').textContent = 'Palabra ' + (fIdx+1) + ' de ' + flashcards.length;
+  document.getElementById('flash-progress').style.width = (((fIdx+1)/flashcards.length)*100) + '%';
+}
+document.getElementById('flash-next').addEventListener('click', () => {
+  fIdx = (fIdx+1) % flashcards.length;
+  renderFlash();
+  speak(flashcards[fIdx].w);
+});
+document.getElementById('flash-prev').addEventListener('click', () => {
+  fIdx = (fIdx-1+flashcards.length) % flashcards.length;
+  renderFlash();
+  speak(flashcards[fIdx].w);
+});
+document.getElementById('flash-speak').addEventListener('click', () => speak(flashcards[fIdx].w));
+
+// ============ MATCH ============
+let matchSel = null, matchDone = 0;
+function renderMatch(){
+  const grid = document.getElementById('match-grid');
+  grid.innerHTML = ''; matchDone = 0; matchSel = null;
+  const all = shuffle([
+    ...matchPairs.map((p,i) => ({txt:p.en, type:'en', id:i})),
+    ...matchPairs.map((p,i) => ({txt:p.es, type:'es', id:i}))
+  ]);
+  all.forEach(item => {
+    const c = document.createElement('div');
+    c.className = 'match-card';
+    c.textContent = item.txt;
+    c.dataset.type = item.type;
+    c.dataset.id = item.id;
+    c.addEventListener('click', () => onMatchClick(c));
+    grid.appendChild(c);
+  });
+  document.getElementById('match-status').textContent = 'Pares: 0 / ' + matchPairs.length;
+}
+function onMatchClick(c){
+  if (c.classList.contains('matched')) return;
+  if (!matchSel) {
+    matchSel = c;
+    c.classList.add('selected');
+    if (c.dataset.type === 'en') speak(c.textContent);
+    return;
+  }
+  if (matchSel === c) { c.classList.remove('selected'); matchSel = null; return; }
+  if (matchSel.dataset.id === c.dataset.id && matchSel.dataset.type !== c.dataset.type) {
+    matchSel.classList.remove('selected');
+    matchSel.classList.add('matched');
+    c.classList.add('matched');
+    matchDone++;
+    document.getElementById('match-status').textContent = 'Pares: ' + matchDone + ' / ' + matchPairs.length;
+    matchSel = null;
+    if (matchDone === matchPairs.length) {
+      setTimeout(() => {
+        document.getElementById('match-status').innerHTML = '🎉 <strong>¡Todos los pares! Sos una genia, Cata.</strong>';
+      }, 300);
+    }
+  } else {
+    c.classList.add('wrong');
+    matchSel.classList.add('wrong');
+    const prev = matchSel;
+    setTimeout(() => { c.classList.remove('wrong'); prev.classList.remove('wrong', 'selected'); }, 700);
+    matchSel = null;
+  }
+}
+document.getElementById('match-reset').addEventListener('click', renderMatch);
+
+// ============ FILL ============
+let fillSel = null, fillDone = 0;
+function renderFill(){
+  const stage = document.getElementById('fill-stage');
+  stage.innerHTML = ''; fillDone = 0; fillSel = null;
+  fillSentences.forEach((s, si) => {
+    const p = document.createElement('div');
+    p.className = 'fill-sentence';
+    const blank = '<span class="fill-blank" data-idx="' + si + '">(' + s.hint + ')</span>';
+    p.innerHTML = s.pre + blank + s.post;
+    stage.appendChild(p);
+  });
+  const opts = document.createElement('div');
+  opts.className = 'fill-options';
+  shuffle(fillSentences.map(s => s.answer)).forEach(ans => {
+    const b = document.createElement('button');
+    b.className = 'fill-opt';
+    b.textContent = ans;
+    b.addEventListener('click', () => {
+      if (b.classList.contains('used')) return;
+      document.querySelectorAll('.fill-opt').forEach(x => x.classList.remove('selected'));
+      fillSel = b;
+      b.classList.add('selected');
+    });
+    opts.appendChild(b);
+  });
+  stage.appendChild(opts);
+  document.querySelectorAll('.fill-blank').forEach(bl => {
+    bl.addEventListener('click', () => {
+      if (!fillSel || bl.classList.contains('filled')) return;
+      const idx = parseInt(bl.dataset.idx);
+      if (fillSentences[idx].answer === fillSel.textContent) {
+        bl.textContent = fillSel.textContent;
+        bl.classList.add('filled');
+        fillSel.classList.add('used');
+        fillSel.classList.remove('selected');
+        fillSel = null;
+        fillDone++;
+        document.getElementById('fill-status').textContent = fillDone + ' / ' + fillSentences.length + ' completas';
+        if (fillDone === fillSentences.length) {
+          document.getElementById('fill-status').innerHTML = '🎉 <strong>¡Todas completas! Bravo Cata.</strong>';
+        }
+      } else {
+        bl.style.background = '#FEE2E2';
+        setTimeout(() => bl.style.background = 'white', 600);
+      }
+    });
+  });
+  document.getElementById('fill-status').textContent = '0 / ' + fillSentences.length + ' completas';
+}
+document.getElementById('fill-reset').addEventListener('click', renderFill);
+
+// ============ MEMORY ============
+let memFlipped = [], memMoves = 0, memMatched = 0, memLock = false;
+function renderMem(){
+  const grid = document.getElementById('mem-grid');
+  grid.innerHTML = ''; memFlipped = []; memMoves = 0; memMatched = 0; memLock = false;
+  const cards = [];
+  memoryPairs.forEach((p, i) => {
+    cards.push({type:'word', val:p.word, pairId:i});
+    cards.push({type:'icon', val:p.icon, pairId:i});
+  });
+  shuffle(cards).forEach(card => {
+    const d = document.createElement('div');
+    d.className = 'mem-card hidden-back';
+    d.dataset.pair = card.pairId;
+    d.dataset.val = card.val;
+    d.dataset.type = card.type;
+    d.addEventListener('click', () => onMemClick(d));
+    grid.appendChild(d);
+  });
+  document.getElementById('mem-status').textContent = 'Pares: 0 / ' + memoryPairs.length;
+  document.getElementById('mem-moves').textContent = 'Intentos: 0';
+}
+function onMemClick(d){
+  if (memLock || d.classList.contains('matched') || d.classList.contains('flipped')) return;
+  d.classList.remove('hidden-back');
+  d.classList.add('flipped');
+  d.textContent = d.dataset.val;
+  if (d.dataset.type === 'word') speak(d.dataset.val);
+  memFlipped.push(d);
+  if (memFlipped.length === 2) {
+    memLock = true;
+    memMoves++;
+    document.getElementById('mem-moves').textContent = 'Intentos: ' + memMoves;
+    const [a, b] = memFlipped;
+    if (a.dataset.pair === b.dataset.pair) {
+      setTimeout(() => {
+        a.classList.add('matched');
+        b.classList.add('matched');
+        memFlipped = [];
+        memMatched++;
+        memLock = false;
+        document.getElementById('mem-status').textContent = 'Pares: ' + memMatched + ' / ' + memoryPairs.length;
+        if (memMatched === memoryPairs.length) {
+          document.getElementById('mem-status').innerHTML = '🏆 <strong>¡Ganaste en ' + memMoves + ' intentos!</strong>';
+        }
+      }, 500);
+    } else {
+      setTimeout(() => {
+        a.classList.remove('flipped');
+        a.classList.add('hidden-back');
+        a.textContent = '';
+        b.classList.remove('flipped');
+        b.classList.add('hidden-back');
+        b.textContent = '';
+        memFlipped = [];
+        memLock = false;
+      }, 1000);
+    }
+  }
+}
+document.getElementById('mem-reset').addEventListener('click', renderMem);
+
+// ============ DETECTIVE ============
+let detDone = 0;
+function renderDetective(){
+  const cont = document.getElementById('detective-container');
+  cont.innerHTML = ''; detDone = 0;
+  detectiveCases.forEach((dc, ci) => {
+    const card = document.createElement('div');
+    card.className = 'detective-card';
+    const title = document.createElement('div');
+    title.className = 'detective-title';
+    title.textContent = '🔍 Caso #' + (ci+1) + ' — ¿De qué país habla?';
+    card.appendChild(title);
+    dc.clues.forEach(cl => {
+      const clue = document.createElement('div');
+      clue.className = 'detective-clue';
+      clue.textContent = '🔎 ' + cl;
+      card.appendChild(clue);
+    });
+    const opts = document.createElement('div');
+    opts.className = 'quiz-options';
+    opts.style.marginTop = '12px';
+    const flags = ['🇨🇳','🇨🇦','🇩🇪','🇲🇽'];
+    dc.options.forEach((op, oi) => {
+      const b = document.createElement('button');
+      b.className = 'quiz-opt';
+      b.textContent = flags[oi] + ' ' + op;
+      b.addEventListener('click', () => {
+        if (b.disabled) return;
+        Array.from(opts.children).forEach((ch, idx) => {
+          ch.disabled = true;
+          if (idx === dc.correct) ch.classList.add('correct');
+          else if (idx === oi) ch.classList.add('wrong');
+        });
+        const fb = document.createElement('div');
+        fb.className = 'feedback ' + (oi === dc.correct ? 'ok' : 'no');
+        fb.innerHTML = (oi === dc.correct ? '✅ ' : '❌ ') + dc.fb;
+        card.appendChild(fb);
+        if (oi === dc.correct) {
+          detDone++;
+          document.getElementById('detective-status').textContent = detDone + ' / 4 resueltos';
+          if (detDone === 4) document.getElementById('detective-status').innerHTML = '🏆 <strong>¡Detective experta!</strong>';
+        }
+      });
+      opts.appendChild(b);
+    });
+    card.appendChild(opts);
+    cont.appendChild(card);
+  });
+  document.getElementById('detective-status').textContent = '0 / 4 resueltos';
+}
+document.getElementById('detective-reset').addEventListener('click', renderDetective);
+
+// ============ VENN ============
+let vennSel = null, vennPlaced = 0;
+function renderVenn(){
+  document.getElementById('col-canada').innerHTML = '';
+  document.getElementById('col-both').innerHTML = '';
+  document.getElementById('col-mexico').innerHTML = '';
+  const bank = document.getElementById('venn-bank');
+  bank.innerHTML = ''; vennPlaced = 0; vennSel = null;
+  shuffle(vennItems).forEach(item => {
+    const b = document.createElement('div');
+    b.className = 'venn-item';
+    b.textContent = item.label;
+    b.dataset.col = item.col;
+    b.dataset.label = item.label;
+    b.addEventListener('click', () => {
+      if (b.classList.contains('used')) return;
+      document.querySelectorAll('.venn-item').forEach(x => x.classList.remove('selected'));
+      vennSel = b;
+      b.classList.add('selected');
+    });
+    bank.appendChild(b);
+  });
+  ['canada','both','mexico'].forEach(col => {
+    const c = document.getElementById('col-' + col);
+    c.onclick = () => {
+      if (!vennSel) return;
+      const correctCol = vennSel.dataset.col;
+      const slot = document.createElement('div');
+      slot.className = 'venn-slot';
+      if (correctCol === col) {
+        slot.classList.add('ok');
+        slot.textContent = vennSel.dataset.label;
+        vennSel.classList.add('used');
+        vennSel.classList.remove('selected');
+        vennPlaced++;
+        document.getElementById('venn-status').textContent = vennPlaced + ' / ' + vennItems.length + ' colocadas';
+        if (vennPlaced === vennItems.length) {
+          document.getElementById('venn-status').innerHTML = '🎉 <strong>¡Perfecto, Cata!</strong>';
+        }
+        c.appendChild(slot);
+      } else {
+        slot.classList.add('no');
+        slot.textContent = '❌ ' + vennSel.dataset.label;
+        c.appendChild(slot);
+        setTimeout(() => slot.remove(), 1100);
+        vennSel.classList.remove('selected');
+      }
+      vennSel = null;
+    };
+  });
+}
+document.getElementById('venn-reset').addEventListener('click', renderVenn);
+
+// ============ DICTATION ============
+let dIdx = 0, dCorrect = 0, dAttempted = 0;
+function renderDict(){
+  document.getElementById('dict-counter').textContent = 'Palabra ' + (dIdx+1) + ' de ' + dictWords.length;
+  document.getElementById('dict-input').value = '';
+  document.getElementById('dict-feedback').style.display = 'none';
+}
+document.getElementById('dict-play').addEventListener('click', () => speak(dictWords[dIdx]));
+document.getElementById('dict-check').addEventListener('click', () => {
+  const v = document.getElementById('dict-input').value.trim().toLowerCase();
+  const correct = dictWords[dIdx].toLowerCase();
+  const fb = document.getElementById('dict-feedback');
+  if (v === '') return;
+  dAttempted++;
+  fb.style.display = 'block';
+  if (v === correct) {
+    dCorrect++;
+    fb.className = 'feedback ok';
+    fb.innerHTML = '🎉 ¡Correcto! Es <strong>' + correct + '</strong>.';
+  } else {
+    fb.className = 'feedback no';
+    fb.innerHTML = 'Casi... La palabra es <strong>' + correct + '</strong>. ¡Escuchala de nuevo!';
+  }
+});
+document.getElementById('dict-skip').addEventListener('click', () => {
+  dIdx = (dIdx+1) % dictWords.length;
+  if (dIdx === 0 && dAttempted >= dictWords.length) {
+    const fb = document.getElementById('dict-feedback');
+    fb.style.display = 'block';
+    fb.className = 'feedback ok';
+    fb.innerHTML = '⭐ ¡Diste la vuelta! Acertaste <strong>' + dCorrect + ' de ' + dAttempted + '</strong>. ¡Seguí practicando!';
+    dCorrect = 0; dAttempted = 0;
+  } else {
+    renderDict();
+  }
+  setTimeout(() => speak(dictWords[dIdx]), 300);
+});
+document.getElementById('dict-input').addEventListener('keypress', (e) => {
+  if (e.key === 'Enter') document.getElementById('dict-check').click();
+});
+
+// ============ QUIZ ============
+let quizAnswers = {};
+function renderQuiz(){
+  quizAnswers = {};
+  const cont = document.getElementById('quiz-container');
+  cont.innerHTML = '';
+  document.getElementById('quiz-result').innerHTML = '';
+  quizQuestions.forEach((qq, qi) => {
+    const d = document.createElement('div');
+    d.className = 'quiz-q';
+    const num = document.createElement('div');
+    num.className = 'quiz-q-num';
+    num.textContent = 'Pregunta ' + (qi+1) + ' de ' + quizQuestions.length;
+    const txt = document.createElement('div');
+    txt.className = 'quiz-q-text';
+    txt.textContent = qq.q;
+    const opts = document.createElement('div');
+    opts.className = 'quiz-options';
+    qq.opts.forEach((op, oi) => {
+      const b = document.createElement('button');
+      b.className = 'quiz-opt';
+      b.textContent = op;
+      b.addEventListener('click', () => {
+        if (quizAnswers[qi] !== undefined) return;
+        quizAnswers[qi] = oi;
+        Array.from(opts.children).forEach((ch, ci) => {
+          ch.disabled = true;
+          if (ci === qq.correct) ch.classList.add('correct');
+          else if (ci === oi) ch.classList.add('wrong');
+        });
+        const fb = document.createElement('div');
+        fb.className = 'feedback ' + (oi === qq.correct ? 'ok' : 'no');
+        fb.innerHTML = (oi === qq.correct ? '✅ ¡Muy bien! ' : '❌ ') + qq.fb;
+        d.appendChild(fb);
+        checkQuizDone();
+      });
+      opts.appendChild(b);
+    });
+    d.appendChild(num);
+    d.appendChild(txt);
+    d.appendChild(opts);
+    cont.appendChild(d);
+  });
+}
+function checkQuizDone(){
+  if (Object.keys(quizAnswers).length === quizQuestions.length) {
+    let score = 0;
+    Object.keys(quizAnswers).forEach(k => {
+      if (quizAnswers[k] === quizQuestions[k].correct) score++;
+    });
+    const r = document.getElementById('quiz-result');
+    let msg = '';
+    if (score === 10) msg = '🌟 ¡PERFECTO! Estás súper lista para el lunes, Cata.';
+    else if (score >= 8) msg = '🎉 ¡Excelente! Muy poquito te falta.';
+    else if (score >= 6) msg = '💪 ¡Vas bien! Repasá un ratito más.';
+    else msg = '🤗 Tranqui Cata. Volvé a las tarjetitas y al cuento.';
+    r.innerHTML = '<div class="score-banner">' +
+      '<div class="score-label">Tu puntaje</div>' +
+      '<div class="score-num">' + score + ' / 10</div>' +
+      '<div class="score-label">' + msg + '</div>' +
+      '<button class="btn btn-primary" style="margin-top:14px;" onclick="renderQuiz()">🔄 Hacer otra vez</button>' +
+      '</div>';
+    r.scrollIntoView({behavior: 'smooth', block: 'nearest'});
+  }
+}
+
+// ============ STORY ============
+const storyData = [
+  {
+    flag: '🇨🇳',
+    name: 'Hong — China',
+    en: [
+      "My name is Hong. I'm from {China}. For my {birthday}, my grandparents always {give} me money.",
+      "My friends and family come to our house. They usually bring {gifts}. We always eat {long noodles}. Long noodles represent a long life. Sometimes there is a {birthday cake}, too."
+    ],
+    es: "Me llamo Hong. Soy de China. Para mi cumpleaños, mis abuelos siempre me dan dinero. Mis amigos y familia vienen a casa. Usualmente traen regalos. Siempre comemos fideos largos. Los fideos largos representan una vida larga. A veces también hay torta de cumpleaños."
+  },
+  {
+    flag: '🇨🇦',
+    name: 'Michelle — Canadá',
+    en: [
+      "I'm Michelle. I'm from {Canada}. I usually have a {party} for my birthday. I {invite} my friends. There is always a birthday {cake}. There is a {coin} in the cake. If you find it, you go first in all the party games!",
+      "My friends put {butter} on my nose. It's a tradition for good luck! After the party, my friends take home a {gift}, like a small toy or some candy."
+    ],
+    es: "Soy Michelle. Soy de Canadá. Usualmente hago una fiesta para mi cumpleaños. Invito a mis amigos. Siempre hay torta de cumpleaños. Hay una moneda en la torta. Si la encontrás, jugás primero en todos los juegos de la fiesta. Mis amigos me ponen manteca en la nariz. ¡Es una tradición para la buena suerte! Después de la fiesta, mis amigos se llevan un regalo a casa, como un juguetito o caramelos."
+  },
+  {
+    flag: '🇩🇪',
+    name: 'Uma — Alemania',
+    en: [
+      "My name is Uma. I'm from {Germany}. My birthday is my favorite day of the year. I don't do any {chores} or {homework}! My family decorates the house. When I wake up, all the {presents} are on a table. There is also a {cake}.",
+      "In the afternoon, my friends and family come to celebrate. We play games and tell silly stories. Then, they sing 'Happy Birthday' to me. My dad {lights} the candles on the cake. First, I make a {wish} and blow out the candles. Then, I {open} my presents!"
+    ],
+    es: "Me llamo Uma. Soy de Alemania. Mi cumple es mi día favorito del año. ¡No hago tareas ni deberes! Mi familia decora la casa. Cuando me despierto, todos los regalos están sobre una mesa. También hay una torta. A la tarde, mis amigos y familia vienen a celebrar. Jugamos y contamos historias divertidas. Después me cantan 'Feliz Cumpleaños'. Mi papá enciende las velas de la torta. Primero pido un deseo y soplo las velas. ¡Después abro mis regalos!"
+  },
+  {
+    flag: '🇲🇽',
+    name: 'Raul — México',
+    en: [
+      "I'm Raul. I'm from {Mexico}. I always have a {party} for my birthday. I invite my family and my school friends. The party is at home or at a party room.",
+      "There is always a {piñata} for my birthday. I love piñatas! Piñatas are full of {candy}. You {cover} your eyes and hit the piñata with a {stick}. When the piñata falls on the floor, everybody runs to get the candy. We always sing a Mexican birthday song."
+    ],
+    es: "Soy Raul. Soy de México. Siempre hago una fiesta para mi cumpleaños. Invito a mi familia y a mis amigos del colegio. La fiesta es en casa o en un salón. Siempre hay una piñata para mi cumple. ¡Amo las piñatas! Las piñatas están llenas de caramelos. Te cubrís los ojos y le pegás a la piñata con un palo. Cuando la piñata cae al piso, todos corren a juntar los caramelos. Siempre cantamos una canción mexicana de cumpleaños."
+  }
+];
+
+const storyQuestions = [
+  {q:"Where is Hong from?", opts:["Canada","China","Germany","Mexico"], correct:1, fb:"Hong is from China 🇨🇳"},
+  {q:"What do Hong and his family eat for his birthday?", opts:["pizza","cake only","long noodles","piñata"], correct:2, fb:"Long noodles — they represent a long life 🍜"},
+  {q:"What does Michelle's family put in the birthday cake?", opts:["a candle","a coin","a candy","a toy"], correct:1, fb:"A coin (una moneda) — if you find it, you go first in the games! 🪙"},
+  {q:"What do Michelle's friends put on her nose?", opts:["cake","water","butter","candy"], correct:2, fb:"Butter (manteca) — it's a tradition for good luck 🧈"},
+  {q:"What does Uma NOT do on her birthday?", opts:["sing","eat cake","chores or homework","open presents"], correct:2, fb:"She doesn't do chores or homework 🎉"},
+  {q:"Who lights the candles in Uma's family?", opts:["Uma","her mom","her dad","her friends"], correct:2, fb:"Her dad lights the candles 🕯️"},
+  {q:"What is inside a piñata?", opts:["money","candy","toys","presents"], correct:1, fb:"Candy! Piñatas are full of candy 🍬"},
+  {q:"How do you hit a piñata?", opts:["with your hands","with a stick","with a ball","with a spoon"], correct:1, fb:"With a stick (un palo) and your eyes covered 🪅"}
+];
+
+function renderStoryHTML(text, hideMode){
+  // Reemplaza {word} con span con clase apropiada
+  return text.replace(/\{([^}]+)\}/g, (match, word) => {
+    const cls = hideMode ? 'story-key' : 'story-key';
+    return '<span class="' + cls + '" data-word="' + word + '">' + word + '</span>';
+  });
+}
+
+function renderStoryRead(){
+  const cont = document.getElementById('story-cards-read');
+  cont.innerHTML = '';
+  storyData.forEach((s, idx) => {
+    const card = document.createElement('div');
+    card.className = 'story-card';
+    const header = document.createElement('div');
+    header.className = 'story-header';
+    header.innerHTML = '<span class="story-flag">' + s.flag + '</span><span class="story-name">' + s.name + '</span>';
+    const listenBtn = document.createElement('button');
+    listenBtn.className = 'story-listen-btn';
+    listenBtn.title = 'Escuchar este párrafo';
+    listenBtn.innerHTML = '<svg width="14" height="14" viewBox="0 0 24 24" fill="#8B5CF6"><path d="M8 5v14l11-7z"/></svg>';
+    listenBtn.addEventListener('click', () => {
+      const plainText = s.en.join(' ').replace(/[{}]/g, '');
+      speak(plainText);
+    });
+    header.appendChild(listenBtn);
+    card.appendChild(header);
+    s.en.forEach(p => {
+      const para = document.createElement('p');
+      para.className = 'story-en';
+      para.innerHTML = renderStoryHTML(p, false);
+      para.style.marginBottom = '8px';
+      card.appendChild(para);
+    });
+    const es = document.createElement('div');
+    es.className = 'story-es';
+    es.id = 'story-es-' + idx;
+    es.textContent = s.es;
+    card.appendChild(es);
+    cont.appendChild(card);
+  });
+  // Click en palabra clave = la pronuncia
+  cont.querySelectorAll('.story-key').forEach(k => {
+    k.addEventListener('click', () => speak(k.dataset.word));
+  });
+}
+
+let translateShown = false;
+function toggleTranslation(){
+  translateShown = !translateShown;
+  document.querySelectorAll('.story-es').forEach(e => {
+    if (translateShown) e.classList.add('show');
+    else e.classList.remove('show');
+  });
+  document.getElementById('story-translate-toggle').textContent = translateShown ? '🌐 Ocultar traducción' : '🌐 Mostrar traducción';
+}
+
+function renderStoryHide(){
+  const cont = document.getElementById('story-cards-hide');
+  cont.innerHTML = '';
+  storyData.forEach(s => {
+    const card = document.createElement('div');
+    card.className = 'story-card';
+    const header = document.createElement('div');
+    header.className = 'story-header';
+    header.innerHTML = '<span class="story-flag">' + s.flag + '</span><span class="story-name">' + s.name + '</span>';
+    card.appendChild(header);
+    s.en.forEach(p => {
+      const para = document.createElement('p');
+      para.className = 'story-en';
+      para.innerHTML = renderStoryHTML(p, true);
+      para.style.marginBottom = '8px';
+      card.appendChild(para);
+    });
+    cont.appendChild(card);
+  });
+  // Toggle hide/reveal en cada palabra clave
+  cont.querySelectorAll('.story-key').forEach(k => {
+    k.addEventListener('click', () => {
+      if (k.classList.contains('hidden-word')) {
+        k.classList.remove('hidden-word');
+        k.classList.add('revealed');
+        speak(k.dataset.word);
+        setTimeout(() => k.classList.remove('revealed'), 600);
+      } else {
+        k.classList.add('hidden-word');
+      }
+    });
+  });
+}
+
+let storyQuizAnswers = {};
+function renderStoryQuestions(){
+  storyQuizAnswers = {};
+  const cont = document.getElementById('story-questions-container');
+  cont.innerHTML = '';
+  storyQuestions.forEach((qq, qi) => {
+    const d = document.createElement('div');
+    d.className = 'quiz-q';
+    const num = document.createElement('div');
+    num.className = 'quiz-q-num';
+    num.textContent = 'Pregunta ' + (qi+1) + ' de ' + storyQuestions.length;
+    const txt = document.createElement('div');
+    txt.className = 'quiz-q-text';
+    txt.textContent = qq.q;
+    const opts = document.createElement('div');
+    opts.className = 'quiz-options';
+    qq.opts.forEach((op, oi) => {
+      const b = document.createElement('button');
+      b.className = 'quiz-opt';
+      b.textContent = op;
+      b.addEventListener('click', () => {
+        if (storyQuizAnswers[qi] !== undefined) return;
+        storyQuizAnswers[qi] = oi;
+        Array.from(opts.children).forEach((ch, ci) => {
+          ch.disabled = true;
+          if (ci === qq.correct) ch.classList.add('correct');
+          else if (ci === oi) ch.classList.add('wrong');
+        });
+        const fb = document.createElement('div');
+        fb.className = 'feedback ' + (oi === qq.correct ? 'ok' : 'no');
+        fb.innerHTML = (oi === qq.correct ? '✅ ¡Muy bien! ' : '❌ ') + qq.fb;
+        d.appendChild(fb);
+      });
+      opts.appendChild(b);
+    });
+    d.appendChild(num);
+    d.appendChild(txt);
+    d.appendChild(opts);
+    cont.appendChild(d);
+  });
+}
+
+// Mode switcher
+document.querySelectorAll('.story-mode-btn').forEach(btn => {
+  btn.addEventListener('click', () => {
+    document.querySelectorAll('.story-mode-btn').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    document.getElementById('story-read').style.display = 'none';
+    document.getElementById('story-hide').style.display = 'none';
+    document.getElementById('story-questions').style.display = 'none';
+    document.getElementById('story-' + btn.dataset.mode).style.display = 'block';
+  });
+});
+
+document.getElementById('story-translate-toggle').addEventListener('click', toggleTranslation);
+document.getElementById('story-listen-all').addEventListener('click', () => {
+  const allText = storyData.map(s => s.en.join(' ').replace(/[{}]/g, '')).join('. ');
+  speak(allText);
+});
+
+// ============ INIT ============
+renderFlash();
+renderMatch();
+renderFill();
+renderMem();
+renderDetective();
+renderVenn();
+renderDict();
+renderQuiz();
+renderStoryRead();
+renderStoryHide();
+renderStoryQuestions();
+</script>
+</body>
+</html>
